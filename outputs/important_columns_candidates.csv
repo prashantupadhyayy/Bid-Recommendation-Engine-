@@ -1,0 +1,23 @@
+column,dtype,missing_pct,unique_count,why_candidate
+BidId,int64,0.0,117999,Core bid info / pricing
+BidFee,float64,1.825,1239,Core bid info / pricing
+BidDate,datetime64[ns],0.0,2274,Core bid info / pricing
+Bid_DueDate,object,55.99,2284,Core bid info / pricing
+Market,object,36.548,66,Geography / market context
+Submarket,object,36.548,1206,Geography / market context
+OfficeId,int64,0.0,59,Entity-level historical performance possible
+Bid_Property_Type,object,5.269,13,Core bid info / pricing
+PropertyId,float64,23.846,69142,Entity-level historical performance possible
+BidCompanyName,object,10.138,6914,Core bid info / pricing; Entity-level historical performance possible
+BidCompanyType,object,10.127,39,Core bid info / pricing; Entity-level historical performance possible
+DistanceInMiles,float64,0.0,67684,Local demographics / demand signal
+JobCount,float64,44.783,27,Local demographics / demand signal
+PopulationEstimate,float64,29.684,6781,Local demographics / demand signal
+AverageHouseValue,float64,29.684,3728,Local demographics / demand signal
+IncomePerHousehold,float64,29.684,6873,Local demographics / demand signal
+YearBuiltRange,object,23.849,9,
+BidStatusName,object,0.0,6,Core bid info / pricing
+Bid_JobPurpose,object,60.902,29,Core bid info / pricing
+Bid_Deliverable,object,61.506,20,Core bid info / pricing
+PropertyType,object,23.849,12,
+ZipCode,object,24.097,8642,Geography / market context

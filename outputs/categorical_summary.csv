@@ -1,0 +1,22 @@
+column,unique_count,top_1_value,top_1_freq,missing_pct
+AddressDisplayCalc,68124,,37382,23.85
+JobName,49049,,70994,45.3
+ZipCode,8642,,37768,24.1
+BidCompanyName,6914,,15890,10.14
+PropertyCity,5905,,37383,23.85
+Submarket,1206,,57283,36.55
+PropertyState,73,Illinois,39740,23.85
+SubType,71,,41851,26.7
+Market,66,,57283,36.55
+OfficeCode,59,194 - Chicago,45048,0.0
+OfficeLocation,58,Chicago,45048,0.0
+OfficeCompanyName,58,Integra Realty Resources - Chicago,45048,0.0
+BidCompanyType,39,Banks / Credit Institutions,86147,10.13
+MarketOrientation,14,Suburban,71769,25.45
+Bid_Property_Type,13,Multifamily,35673,5.27
+PropertyType,12,,37380,23.85
+BusinessSegment,12,Financing,123934,10.65
+YearBuiltRange,9,Missing,44589,23.85
+GrossBuildingAreaRange,9,,37380,23.85
+BidStatusName,6,Won,78578,0.0
+JobStatus,5,Closed,76586,44.78
